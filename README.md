@@ -8,7 +8,7 @@
 
 | 프로젝트 | 집중한 문제 | 역할과 근거 |
 |---|---|---|
-| [캡아메리카뱅크](https://github.com/noviz-domino/avengers-bank-noviz) | AI 상담을 권한·PIN 승인·중복 방지와 연결 | 팀 기획 후 개인 구현·고도화. [사례](docs/case-studies/capamerica.md) |
+| [캡아메리카뱅크](https://github.com/noviz-domino/avengers-bank-noviz) | AI 상담을 권한·PIN 승인·중복 방지와 연결, 응답 시간 단계별 측정 개선(p50 11.3초 → 1.1초) | 팀 기획 후 개인 구현·고도화. [사례](docs/case-studies/capamerica.md) |
 | [금융 문서 RAG Agent](https://github.com/noviz-domino/financial-rag-agent) | 복잡한 PDF의 근거 보존과 과다 거절 개선 | 3인 팀. 전처리·Agent 구조·설정 비교 중심. [사례](docs/case-studies/rag.md) |
 | [ReplyGate](projects/replygate/) | 정책 근거가 있는 초안과 사람 승인 후 발송 | 개인 프로젝트. [사례](docs/case-studies/reply.md) |
 
@@ -20,14 +20,14 @@
 | 2026.10 - 11 | [Contest Radar](https://contest-radar-eta.vercel.app) | 수집·요약·중복 판정, 필터·캘린더·북마크. 11월 북마크 전용 보기·Paper 테마 반영. 코치는 로컬 MVP |
 | 2026.10 - 현재 | KIC AI 에이전트 공모전 | 개인 참가. 대회 기간 코드·상세 자료 비공개 |
 | 2026.11 | AWS 검색 배포 실습 | FastAPI·Docker Compose·EC2·RDS·pgvector 연결 실습 |
-| 2026.11 | Agent Command | C# 코어와 규칙 기반 CLI. LLM 실행·게임 화면 미구현 |
 
 ## 기술과 경험
 
 - **주로 사용하는 기술:** Python, FastAPI, LangGraph, LangChain, Gemini, MCP, PostgreSQL.
-- **문서 검색:** PDF 전처리, BM25 + 벡터 검색, Chroma·pgvector, 청킹·RAG 평가. Parent-Child RAG 설정 비교, 관계 그래프 기반 조사 설계 경험.
+- **에이전트:** 에이전트 오케스트레이션, 멀티 에이전트, ReAct 에이전트, Tool Calling.
+- **문서 검색:** PDF 전처리, 벡터 검색, Chroma·pgvector, 청킹·RAG 평가. Parent-Child RAG 설정 비교, 관계 그래프 기반 조사 설계 경험.
 - **제품 구현:** Next.js·TypeScript, Kotlin·Jetpack Compose, n8n.
-- **실행과 검증:** Docker, GitHub Actions, Oracle Cloud, LangSmith·Langfuse. EC2·RDS는 배포 실습 경험.
+- **실행과 검증:** Docker, GitHub Actions, AWS(EC2·RDS 배포 실습), Oracle Cloud, LangSmith·Langfuse.
 - **교육:** 멀티캠퍼스 AI 에이전트 엔지니어 트랙, 2026.07 - 2027.01 수강 중.
 
 ## 이전 프로젝트와 소스 보관본
@@ -36,7 +36,7 @@
 
 | 분야 | 프로젝트 |
 |---|---|
-| Agent | [대화형 은행 업무](https://github.com/noviz-domino/langgraph-financial-agent), [종합소득세 신고 준비](projects/multi-agent-tax-prep/), [가계부](projects/personal-budget-ai-agent/) |
+| Agent | [종합소득세 신고 준비](projects/multi-agent-tax-prep/), [가계부](projects/personal-budget-ai-agent/) |
 | RAG | [노동법 비서](projects/legal_secretary/), [검색 설정 비교 실험](projects/rag-experiment-script/) |
 | 자동화 | [금융 뉴스 브리핑](projects/n8n-finance-news-briefing/), [VOC 분석](projects/n8n-voc-analysis-agent/) |
 | 웹·앱 | [식단 생성](projects/mealmate/), [맛집 기록](projects/go-eat/), [토익 단어 앱](projects/englishWordApp/) |
