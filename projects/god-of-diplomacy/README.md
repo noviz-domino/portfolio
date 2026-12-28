@@ -51,9 +51,7 @@ python -m uvicorn main:app --port 8000
 ├── main.py           # FastAPI 서버 (정적 페이지 서빙 + /api/turn)
 ├── index.html        # 프론트엔드 (UI + 게임 로직)
 ├── requirements.txt  # 의존성 목록
-├── .env.example      # API 키 템플릿
-├── 기획서.md         # 게임 기획서
-└── CLAUDE.md         # 개발 컨텍스트 문서
+└── .env.example      # API 키 템플릿
 ```
 
 ## 설계 포인트

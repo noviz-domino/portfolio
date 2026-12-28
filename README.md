@@ -4,7 +4,9 @@
 
 은행 상담, 코드 보안 점검, 인수 실사, 고객 응대처럼 틀리면 곤란한 일에 AI를 붙여 왔습니다. 2024년 대학에서 흩어진 법령을 찾아 주는 법률비서를 만들며 시작했습니다. 2026년 7월부터는 에이전트 과정을 들으며 배운 것을 프로젝트로 하나씩 만들고 있습니다.
 
-[포트폴리오 사이트](https://noviz-domino.github.io/) · [학습 기록](https://github.com/noviz-domino/TIL) · [LinkedIn](https://www.linkedin.com/in/kim-min-seok-domino/) · noviz2025@gmail.com
+이 저장소에는 [포트폴리오 사이트](https://noviz-domino.github.io/)에서 소개한 프로젝트의 주요 코드를 모아 두었습니다.
+
+[학습 기록](https://github.com/noviz-domino/TIL) · [LinkedIn](https://www.linkedin.com/in/kim-min-seok-domino/) · noviz2025@gmail.com
 
 ## 먼저 볼 프로젝트
 
@@ -40,7 +42,7 @@
 
 **Kick the Tires** · 인수 실사
 
-회사를 사기 전에 파는 쪽이 부른 가격이 맞는지 따져 보는 앱입니다. 삼일회계법인 AX 공모전에 혼자 참가해 상위 5%에 들었습니다.
+회사를 사기 전에 파는 쪽이 부른 가격이 맞는지 따져 보는 앱입니다. 혼자 참가한 공모전에서 상위 5%에 들었습니다.
 
 [데모](https://ktt-w66x.axhub.app) · [만든 과정](docs/case-studies/kick-the-tires.md) · 코드 비공개
 
@@ -68,7 +70,7 @@
 | 에이전트 | [종합소득세 신고 준비](projects/multi-agent-tax-prep/) · 조사, 기획, 검토 담당이 신고 준비물을 나눠 챙깁니다.<br>[가계부](projects/personal-budget-ai-agent/) · 말로 수입과 지출을 기록합니다. |
 | 공모전 | 국부펀드 KIC AI 에이전트 공모전 · 개인 참가. 대회 규정에 따라 코드와 자료는 공개하지 않습니다. |
 | 웹 · 앱 | [토익 단어 앱](projects/englishWordApp/) · 토익 단어를 듣고 퀴즈로 외우는 안드로이드 앱입니다. [Google Play](https://play.google.com/store/apps/details?id=com.voca.englishwordapp)<br>[MealMate](projects/mealmate/) · 냉장고 재료로 며칠치 식단을 짜 줍니다. [데모](https://mealmate-inky.vercel.app)<br>[가봐야 알지](projects/go-eat/) · 검색해도 안 나오는 시골 맛집을 기록합니다. [데모](https://go-eat-noviz.vercel.app) |
-| 게임 · 실험 | [스쳐야 산다](projects/cosmic-grazer/) · 브라우저에서 바로 하는 탄막 게임입니다. [해 보기](https://noviz-domino.github.io/cosmic-grazer/)<br>[외교의 신](projects/god-of-diplomacy/) · 대통령이 되어 외교 위기를 풀어 가는 텍스트 게임입니다.<br>[데이터 가치 실험](https://github.com/noviz-domino/data-value-sandbox) · 어떤 데이터를 모아야 예측이 되는지 공개 데이터와 합성 데이터로 재 봤습니다. [열어 보기](https://noviz-domino.github.io/data-value-sandbox/) |
+| 게임 · 실험 | [스쳐야 산다](https://github.com/noviz-domino/cosmic-grazer) · 브라우저에서 바로 하는 탄막 게임입니다. [해 보기](https://noviz-domino.github.io/cosmic-grazer/)<br>[외교의 신](projects/god-of-diplomacy/) · 대통령이 되어 외교 위기를 풀어 가는 텍스트 게임입니다.<br>[데이터 가치 실험](https://github.com/noviz-domino/data-value-sandbox) · 어떤 데이터를 모아야 예측이 되는지 공개 데이터와 합성 데이터로 재 봤습니다. [열어 보기](https://noviz-domino.github.io/data-value-sandbox/) |
 
 ## 기술
 
@@ -90,4 +92,4 @@ AI와 함께 구현하고 코드가 어떻게 동작하는지 직접 읽으며 �
 
 ---
 
-`projects/`에는 공개할 수 있는 프로젝트의 소스 사본이 있습니다. 따로 저장소가 있는 프로젝트는 링크한 저장소가 최신입니다. 은행과 금융 프로젝트의 계좌와 거래는 모두 가상 데이터입니다. 저장소를 고친 기록은 [정돈 기록](docs/CHANGELOG.md)에 있습니다.
+`projects/`에는 공개할 수 있는 프로젝트의 주요 코드가 있습니다. 주석이나 문서에 나오는 기획서와 개발일지는 올리지 않았습니다. 따로 저장소가 있는 프로젝트는 링크한 저장소가 최신입니다. 은행과 금융 프로젝트의 계좌와 거래는 모두 가상 데이터입니다.

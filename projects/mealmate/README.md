@@ -5,7 +5,7 @@
 [![라이브 데모](https://img.shields.io/badge/라이브_데모-mealmate--inky.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mealmate-inky.vercel.app)
 
 > Supabase 무료 플랜이라 데모가 일시정지되어 있을 수 있습니다. 그럴 때는 아래 화면 캡처를 참고해주세요.
-> 유지 방법은 [라이브 데모 유지](docs/라이브데모_유지.md)에 정리해두었습니다.
+> 데모가 멈추지 않게 관리하는 방법은 [데모 유지 기록](../../docs/supabase-keepalive.md)에 있습니다.
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -74,7 +74,7 @@ Supabase RLS(Row Level Security)로 사용자별 데이터를 분리했다. 조�
 
 ## 막혔던 문제들
 
-개발 과정에서 실제로 겪은 것들이다. 자세한 기록은 [`docs/개발일지.md`](docs/개발일지.md)에 있다.
+개발 과정에서 실제로 겪은 것들이다.
 
 **로컬에선 되는데 배포만 실패했다.** 파일명을 `signupForm.tsx`로 두고 `SignupForm`으로 import하고 있었다. Windows 파일 시스템은 대소문자를 구분하지 않아서 로컬에서는 멀쩡히 돌아갔지만, Vercel의 리눅스 환경에서는 파일을 못 찾는다. **개발 환경과 배포 환경의 차이가 빌드 실패로 드러난 첫 사례였다.**
 
@@ -99,9 +99,10 @@ Supabase RLS(Row Level Security)로 사용자별 데이터를 분리했다. 조�
 
 ```bash
 npm install
-cp .env.example .env.local   # 아래 값들을 채운다
 npm run dev
 ```
+
+실행하기 전에 `.env.local` 파일을 만들고 아래 값을 채운다.
 
 ```
 NEXT_PUBLIC_SUPABASE_URL=
@@ -113,15 +114,6 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000
 
 DB 스키마는 [`supabase/migrations/`](supabase/migrations/)에 있다.
 
-## 문서
-
-| 문서 | 내용 |
-|---|---|
-| [기획서](docs/spec/기획서.md) | 요구사항과 화면 설계 |
-| [개발일지](docs/개발일지.md) | 막힌 지점과 해결 과정 |
-| [제작매뉴얼](docs/spec/제작매뉴얼.md) | 구현 순서 |
-| [라이브 데모 유지](docs/라이브데모_유지.md) | Supabase 무료 플랜 자동 정지 방지 |
-
 ---
 
-개인 프로젝트 · 개발 기간 3일 · 커밋 34개
+개인 프로젝트
