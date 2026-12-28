@@ -37,7 +37,7 @@
       "credentials": {
         "googleSheetsOAuth2Api": {
           "id": "xbs1q6DTYjNoomUV",
-          "name": "구글 시트 미니프로젝트용"
+          "name": "구글 시트"
         }
       }
     },
@@ -201,7 +201,7 @@
       "credentials": {
         "googleSheetsOAuth2Api": {
           "id": "xbs1q6DTYjNoomUV",
-          "name": "구글 시트 미니프로젝트용"
+          "name": "구글 시트"
         }
       }
     }

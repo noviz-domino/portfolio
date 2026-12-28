@@ -21,7 +21,7 @@
       "credentials": {
         "telegramApi": {
           "id": "8sdQtVtcbcWvE3wQ",
-          "name": "미니프로젝트용_cx어시스턴트"
+          "name": "텔레그램 봇"
         }
       }
     },
@@ -147,7 +147,7 @@
       "credentials": {
         "telegramApi": {
           "id": "8sdQtVtcbcWvE3wQ",
-          "name": "미니프로젝트용_cx어시스턴트"
+          "name": "텔레그램 봇"
         }
       },
       "onError": "continueRegularOutput"
@@ -179,7 +179,7 @@
       "credentials": {
         "googleSheetsOAuth2Api": {
           "id": "xbs1q6DTYjNoomUV",
-          "name": "구글 시트 미니프로젝트용"
+          "name": "구글 시트"
         }
       }
     },
@@ -218,7 +218,7 @@
       "credentials": {
         "gmailOAuth2": {
           "id": "3uA6VG6NsBe4xY78",
-          "name": "gmail 미니프로젝트용"
+          "name": "Gmail"
         }
       }
     },
@@ -474,7 +474,7 @@
       "credentials": {
         "googleSheetsOAuth2Api": {
           "id": "xbs1q6DTYjNoomUV",
-          "name": "구글 시트 미니프로젝트용"
+          "name": "구글 시트"
         }
       }
     },
@@ -498,7 +498,7 @@
       "credentials": {
         "telegramApi": {
           "id": "8sdQtVtcbcWvE3wQ",
-          "name": "미니프로젝트용_cx어시스턴트"
+          "name": "텔레그램 봇"
         }
       }
     },
@@ -522,7 +522,7 @@
       "credentials": {
         "telegramApi": {
           "id": "8sdQtVtcbcWvE3wQ",
-          "name": "미니프로젝트용_cx어시스턴트"
+          "name": "텔레그램 봇"
         }
       },
       "onError": "continueRegularOutput"
@@ -779,7 +779,7 @@
       "credentials": {
         "googleSheetsOAuth2Api": {
           "id": "xbs1q6DTYjNoomUV",
-          "name": "구글 시트 미니프로젝트용"
+          "name": "구글 시트"
         }
       }
     },
@@ -803,7 +803,7 @@
       "credentials": {
         "telegramApi": {
           "id": "8sdQtVtcbcWvE3wQ",
-          "name": "미니프로젝트용_cx어시스턴트"
+          "name": "텔레그램 봇"
         }
       }
     },
@@ -834,7 +834,7 @@
       "credentials": {
         "googleSheetsOAuth2Api": {
           "id": "xbs1q6DTYjNoomUV",
-          "name": "구글 시트 미니프로젝트용"
+          "name": "구글 시트"
         }
       }
     },
@@ -878,7 +878,7 @@
       "credentials": {
         "googleSheetsOAuth2Api": {
           "id": "xbs1q6DTYjNoomUV",
-          "name": "구글 시트 미니프로젝트용"
+          "name": "구글 시트"
         }
       }
     },
@@ -954,7 +954,7 @@
       "credentials": {
         "gmailOAuth2": {
           "id": "3uA6VG6NsBe4xY78",
-          "name": "gmail 미니프로젝트용"
+          "name": "Gmail"
         }
       },
       "onError": "continueRegularOutput"
@@ -980,7 +980,7 @@
       "credentials": {
         "gmailOAuth2": {
           "id": "3uA6VG6NsBe4xY78",
-          "name": "gmail 미니프로젝트용"
+          "name": "Gmail"
         }
       }
     },
@@ -1234,7 +1234,7 @@
       "credentials": {
         "googleSheetsOAuth2Api": {
           "id": "xbs1q6DTYjNoomUV",
-          "name": "구글 시트 미니프로젝트용"
+          "name": "구글 시트"
         }
       }
     },
@@ -1282,7 +1282,7 @@
       "credentials": {
         "telegramApi": {
           "id": "8sdQtVtcbcWvE3wQ",
-          "name": "미니프로젝트용_cx어시스턴트"
+          "name": "텔레그램 봇"
         }
       }
     },
@@ -1313,7 +1313,7 @@
       "credentials": {
         "googleSheetsOAuth2Api": {
           "id": "xbs1q6DTYjNoomUV",
-          "name": "구글 시트 미니프로젝트용"
+          "name": "구글 시트"
         }
       }
     },
@@ -1385,7 +1385,7 @@
       "credentials": {
         "telegramApi": {
           "id": "8sdQtVtcbcWvE3wQ",
-          "name": "미니프로젝트용_cx어시스턴트"
+          "name": "텔레그램 봇"
         }
       }
     }

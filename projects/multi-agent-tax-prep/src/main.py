@@ -32,7 +32,7 @@ def print_response(result: dict) -> None:
     executed = result.get("executed_agents", [])
 
     if executed:
-        # 과제 조건: 실제 실행한 에이전트의 이름과 호출 순서를 확인할 수 있게 출력
+        # 실제 실행한 에이전트의 이름과 호출 순서를 확인할 수 있게 출력한다
         order = " → ".join(f"{i}. {name}" for i, name in enumerate(executed, start=1))
         print(f"\n[실행 순서] {order}")
 
