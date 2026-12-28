@@ -4,8 +4,8 @@ from pathlib import Path         # 파일/폴더 존재 여부 확인에 사용
 import yaml                      # YAML 파일을 파이썬 dict로 읽어주는 라이브러리
 from dotenv import load_dotenv   # .env 파일 안의 환경변수(API 키 등)를 불러오는 함수
 
-# .env 파일은 두 저장소(aim-ai-agent, aim-ai-agent-practice)의 한 단계 위, 항상 이 절대경로에 있다
-load_dotenv(dotenv_path=r"C:\Users\HOME\Desktop\260811\.env")
+# 이 폴더의 .env 파일에서 GEMINI_API_KEY를 읽는다
+load_dotenv(Path(__file__).with_name(".env"))
 
 REQUIRED_KEYS = ["experiment_name", "data", "models", "chunk", "search", "rerank", "evaluation", "pacing"]
 VALID_STRATEGIES = ["similarity", "mmr", "bm25", "hybrid"]
